@@ -184,8 +184,7 @@ For issues, questions, or suggestions:
 
 ## Author
 
-Original Template: CodeWithHarry (https://github.com/CodeWithHarry)
-Customized by: kmahima138-glitch
+Mahima Kumari
 
 ---
 
